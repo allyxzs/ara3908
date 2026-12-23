@@ -1,0 +1,33 @@
+{
+ "n": 3908,
+ "name": "Savings Diary",
+ "function": "financial diary of savings & goals with timeline, milestones and monthly retrospective",
+ "palette": "#38bdf8",
+ "layout": "dial",
+ "port": 39080,
+ "defaults": [
+  48.0,
+  3.0,
+  3600.0,
+  3000.0
+ ],
+ "result": [
+  600.0,
+  200.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 10 H88 V106 L78 98 L68 106 L58 98 L48 106 L38 98 L32 104Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M44 34 H76 M44 52 H76 M44 70 H64\" stroke=\"#38bdf8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
