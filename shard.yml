@@ -1,0 +1,10 @@
+name: ara3908
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Savings Diary — financial diary of savings & goals with timeline, milestones and monthly retrospective (ARA 3908, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3908:
+    main: src/main.cr
